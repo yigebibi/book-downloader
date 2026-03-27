@@ -1,0 +1,20 @@
+{
+  "公共领域(官方)": {
+    "type": "gutendex",
+    "api": "https://gutendex.com/books"
+  },
+  "Snapd镜像源": {
+    "type": "bqg_api",
+    "api": "https://m.bqg329.cc"
+  },
+  "2kk源(网页直连)": {
+    "type": "2kk_html",
+    "api": "http://m.2kk.la"
+  },
+  "2kk源(PC网页直连)": {
+    "type": "2kk_html_pc",
+    "api": "http://www.2kk.la",
+    "user": "bilibibibi",
+    "password": "fyy990712"
+  }
+}

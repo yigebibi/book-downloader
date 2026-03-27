@@ -1,0 +1,35 @@
+# 敏感文件
+*cookies*.json
+chrome_profile/
+
+# Python
+__pycache__/
+*.py[cod]
+*.spec
+
+# 构建产物
+build/
+dist/
+
+# 输出文件
+downloads/
+output.epub
+output.txt
+app.log
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+
+# Claude 本地配置（含token）
+.claude/
+
+# 数据库和日志
+*.db
+*.log
+
+# 下载的书籍
+v2/library/
